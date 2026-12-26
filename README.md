@@ -16,6 +16,8 @@
 
 ---
 
+<p align="center"><img src="assets/tello_internals.jpg" width="36%" alt="The DJI Tello with its lower cover removed, showing the downward-facing sensors"></p>
+
 ## TL;DR
 
 The drone streams video to a computer, which finds a yellow target and flies the drone so that the target stays centered and about 30 cm away.
